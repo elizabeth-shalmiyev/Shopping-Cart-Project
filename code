@@ -1,0 +1,4 @@
+const clothes = [
+  { name: "Plaid Button Top", price: $20, color: pink, material: linen },
+  {},
+];
