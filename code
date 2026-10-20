@@ -137,13 +137,38 @@ const clothes = [
     price: 5.0,
     category: "accessories",
     color: "teal",
-    material: "plastic",
+    material: "cotton",
   },
   {
     name: "Headband",
     price: 5.0,
     category: "accessories",
     color: "teal",
-    material: "plastic",
+    material: "cotton",
   },
 ];
+//
+
+//add to cart
+const cart = [];
+function AddtoCart(outfit) {
+  if (clothes[outfit.name]) {
+    clothes++;
+  } else {
+    AddtoCart[outfit.name] = outfit;
+  }
+}
+
+//remove items from cart
+function RemovefromCart(outfit) {
+  if (clothes[outfit.name]) {
+    clothes--;
+  } else {
+    RemovefromCart[outfit.name] = outfit;
+  }
+}
+
+let total = 0;
+function AddTotal(outfit) {
+  price++;
+}
