@@ -147,28 +147,32 @@ const clothes = [
     material: "cotton",
   },
 ];
-//
+//filter
+
+const ShownProducts = clothes.filter((clothes) => ButtonClick === true); //needs the button clicks to be added
 
 //add to cart
 const cart = [];
-function AddtoCart(outfit) {
-  if (clothes[outfit.name]) {
-    clothes++;
-  } else {
-    AddtoCart[outfit.name] = outfit;
-  }
+function AddtoCart(clothes) {
+  clothes.push; //add to the list
+  return cart.length; //return that
 }
 
 //remove items from cart
-function RemovefromCart(outfit) {
-  if (clothes[outfit.name]) {
-    clothes--;
-  } else {
-    RemovefromCart[outfit.name] = outfit;
-  }
+
+function RemovefromCart(clothes) {
+  clothes.pull;
+  return cart.length; //return that
 }
 
-let total = 0;
-function AddTotal(outfit) {
-  price++;
+//add total
+function AddTotal(clothes) {
+  let price = 0;
+  if (AddtoCart === true) {
+    clothes.forEach((clothes) => console.log(Object.values(price)));
+  }
+  console.log(price);
 }
+
+AddtoCart("Shorts");
+AddTotal("Shorts");
