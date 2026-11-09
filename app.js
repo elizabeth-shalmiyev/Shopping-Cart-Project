@@ -20,6 +20,7 @@ function inject(item) {
     <p>${clothes.price}</p>
 </div>`);
 }
+inject("Autumn Cardigan");
 //inject("Mason");
 //btn.addEventListener("click", function () {
 // x++;
