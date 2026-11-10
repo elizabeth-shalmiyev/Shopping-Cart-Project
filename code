@@ -5,6 +5,8 @@ const clothes = [
     price: 20.0,
     color: "pink",
     material: "linen",
+    image:
+      "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQBH3GxHvRZFQQaq5AcQ8E4vZ9Cp4I35_G9YRLUiXEAH5w8LQIAoUeoLqOuub6VPNTatwQqglxy2XgPKi4FRHTMHJkfONeK2Dixo6VEvmv-RNKRR3n8XZtnpg",
   },
   {
     name: "Autumn Cardigan",
@@ -12,6 +14,8 @@ const clothes = [
     category: "tops",
     color: "beige",
     material: "cashmere",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToGq2iflwUoEFl2R0cO3lFR_-I9xiZTLESCBClKc1IPQ&s;",
   },
   {
     name: "Summer Blouse",
@@ -19,6 +23,7 @@ const clothes = [
     category: "tops",
     color: "white",
     material: "linen",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfzXozeVtuKueemDRyH0e8AHSRDXkva-AX4LSHnd3zvg&s=10"
   },
   {
     name: "Halter Top",
@@ -26,6 +31,7 @@ const clothes = [
     category: "tops",
     color: "white",
     material: "cotton",
+    image: 
   },
   {
     name: "Halter Top",
