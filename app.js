@@ -200,9 +200,9 @@ function inject(clothes) {
   const container = document.querySelector(".container");
   container.insertAdjacentHTML(
     "beforeend",
-    `div class="card" data-item="${clothes.name}">
- <h2 class="card-header">${clothes.name}</h2>
-    <img class="card.img" src="${clothes.image}" alt="" />
+    `<div class="card" data-item="${clothes.name}">
+     <h2 class="card-header">${clothes.name}</h2>
+    <img class="card-img" src="${clothes.image}" alt="" />
     <button id=".card-btn">Shop Here!</button>
     <p>${clothes.price}</p>
 </div>`,
