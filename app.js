@@ -32,6 +32,8 @@ const clothes = [
     category: "tops",
     color: "white",
     material: "cotton",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRruj17FMdUQV5F19wvvSd1HOn2G6dy449tvWLrUFz9hA&s=10",
   },
   {
     name: "Halter Top",
@@ -39,6 +41,8 @@ const clothes = [
     category: "tops",
     color: "pink",
     material: "cotton",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLTXbY6PpV1V2kmBvjAKJIXOw8gVlJnDCnn1S1lSI5zg&s=10",
   },
   {
     name: "Halter Top",
@@ -46,6 +50,8 @@ const clothes = [
     category: "tops",
     color: "mint",
     material: "cotton",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtokYq-77R7_3wl0TwflhjBDXu9j5PjxNzqKqKpavXzg&s=10",
   },
   {
     name: "Tank Top",
@@ -53,6 +59,8 @@ const clothes = [
     catgeory: "tops",
     color: "teal",
     material: "cotton",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWypOHeG1uXN-o1Hg_jNDXDqdfo9MSg76CG0QftW7Hw&s=10",
   },
   {
     name: "Long Sleeved Ribbed Top",
@@ -60,6 +68,8 @@ const clothes = [
     category: "tops",
     color: "mint",
     material: "cotton",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtGe0VIY2vi4wJGM74UWgKWe4VBnsIL6eLFKrUkI_wLg&s",
   },
   {
     name: "Knitted Sweater",
@@ -67,6 +77,8 @@ const clothes = [
     category: "tops",
     color: "white",
     material: "wool",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtDtQYcw6mud4iSfr4K55WrsFwHJtGN_nG1U5lH84_hA&s=10",
   },
   {
     name: "Pullover Cardigan",
@@ -74,6 +86,8 @@ const clothes = [
     category: "tops",
     color: "beige",
     material: "wool",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsTV3uD-QUKfocO4wh3ghT1RZ8rcpzK5YezPCr7QWk5w&s=10",
   },
   {
     name: "Pullover Cardigan",
@@ -81,6 +95,8 @@ const clothes = [
     category: "tops",
     color: "red",
     material: "wool",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRREF1Qbk-e_s5P0kIND8ZbawnP82a6YKRIthxY4Ub7kA&s=10",
   },
   {
     name: "Bow-Tied Top",
@@ -88,6 +104,8 @@ const clothes = [
     category: "tops",
     color: "mint,",
     material: "linen",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmriPSYvsyLY-5n-QhWbWgywLvw4cCiibOvYcgoS-70A&s=10",
   },
   {
     name: "Bow-Tied Top",
@@ -95,6 +113,8 @@ const clothes = [
     category: "tops",
     color: "teal",
     material: "linen",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScd__OP06RzosyWm703fAYtWblqo6UNNOWR_FN7ggg6Q&s=10",
   },
   {
     name: "Foldover Leggings",
@@ -102,6 +122,8 @@ const clothes = [
     category: "pants",
     color: "pink",
     material: "spandex",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTF5bEB4XfpZg2CUcyDIbpzOBiILE_XIJb6un6dyIyDQ&s",
   },
   {
     name: "Ripped Jeans",
@@ -109,6 +131,8 @@ const clothes = [
     category: "pants",
     color: "blue",
     material: "denim",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW0sf7OJuwbTeV_S6Xvqc7lFd0EPKx1kaFLzp3Adal3A&s=10",
   },
   {
     name: "Foldover Jeans",
@@ -116,13 +140,17 @@ const clothes = [
     category: "pants",
     color: "pink",
     material: "denim",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU1LiR8y3tA-EerffuB7v4pZ1sFkJGGkjoFD6st0VjBg&s=10",
   },
   {
-    name: "Foldover Sweatpants",
+    name: "Sweatpants",
     price: 35.0,
     category: "pants",
     color: "lilac",
     material: "cotton",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM3cqc1e24oBZjpCNckw5a4syDBJnZYisccD---g7VSg&s=10",
   },
   {
     name: "Shorts",
@@ -130,6 +158,8 @@ const clothes = [
     category: "pants",
     color: "navy",
     material: "linen",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS1iVUPA8B38xHOjeg1q77nNIAJPqH6FgHqUfoflExAw&s=10",
   },
   {
     name: "Flower Claw Clip",
@@ -137,6 +167,17 @@ const clothes = [
     category: "accessories",
     color: "pink",
     material: "plastic",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwc61OnvvOQ2BpsI01hizEiPycxccBMcB5h3iqMUjVGQ&s=10",
+  },
+  {
+    name: "Headband",
+    price: 5.0,
+    category: "accessories",
+    color: "pink",
+    material: "cotton",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEKE6PaKPWa8xfyhyJX1f-NwEqFWH_J2tbKcl-_i0eMQ&s",
   },
   {
     name: "Headband",
@@ -144,13 +185,8 @@ const clothes = [
     category: "accessories",
     color: "teal",
     material: "cotton",
-  },
-  {
-    name: "Headband",
-    price: 5.0,
-    category: "accessories",
-    color: "teal",
-    material: "cotton",
+    image:
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyZyqfwY9LEkHWOw-h9ElLNpS3rMCnwn6lsSk-Nf00qw&s=10",
   },
 ];
 //filter
@@ -208,7 +244,7 @@ function inject(clothes) {
 </div>`,
   );
 }
-inject(clothes[0]);
+clothes.forEach((clothes) => inject(clothes));
 //inject("Mason");
 //btn.addEventListener("click", function () {
 // x++;
