@@ -14,24 +14,38 @@ body,
   align-items: center;
   text-align: center;
   height: 100vh;
-  color: hsl(0, 0%, 0%);
-  background-image: linear-gradient(rgb(182, 246, 255) rgba(182, 246, 255));
+  color: hsl(180, 100%, 87%);
+  background-color: turquoise;
+  background-image: url(https://i.pinimg.com/736x/1c/5d/aa/1c5daac70ced247c94f29121694b64a5.jpg);
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
+  border-radius: 3rem;
+  margin: 2rem auto;
+  padding: 3rem;
 }
 .hero h1 {
   font-size: 10rem;
   text-shadow:
     0 2px,
-    8px rgba(255, 255, 255, 0.9);
+    8px rgba(0, 103, 121, 0.9);
   margin-bottom: 2rem;
+  color: rgba(0, 150, 177, 0.89);
+  background-color: hsl(180, 100%, 87%);
+  border-radius: 2rem;
+  margin: 2rem auto;
+  padding: 3rem;
 }
 .hero p {
   font-size: 2.4rem;
   margin-bottom: 3rem;
-  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  text-shadow: 0 2px 6px rgba(0, 114, 134, 0.89);
   text-align: center;
+  color: rgba(0, 150, 177, 0.89);
+  background-color: hsl(180, 100%, 87%);
+  border-radius: 2rem;
+  margin: 2rem auto;
+  padding: 2rem;
 }
 .btn {
   display: inline-block;
@@ -45,8 +59,8 @@ body,
 .box {
   display: flex;
   flex-wrap: wrap;
-  width: 1000px;
-  height: 4200px;
+  width: 2000px;
+  height: 2000px;
   background-color: aqua;
 }
 .container {
@@ -80,4 +94,14 @@ body,
 .card-img {
   width: 60%;
   align-items: center;
+}
+.pop {
+  display: none;
+  height: 500px;
+  width: 500px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background-color: aqua;
+  transform: treanslate (-50%, -50%);
 }
