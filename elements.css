@@ -2,7 +2,7 @@ html,
 body,
 * {
   font-size: 10px;
-  font-family: Georgia;
+  font-family: Times;
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -28,9 +28,9 @@ body,
   font-size: 10rem;
   text-shadow:
     0 2px,
-    8px rgba(0, 103, 121, 0.9);
+    8px rgba(0, 48, 56, 0.9);
   margin-bottom: 2rem;
-  color: rgba(0, 150, 177, 0.89);
+  color: rgba(0, 0, 0, 0.89);
   background-color: hsl(180, 100%, 87%);
   border-radius: 2rem;
   margin: 2rem auto;
@@ -54,7 +54,7 @@ body,
   background-color: hsl(200, 100% 80%);
   text-decoration: none;
   border-radius: 5rem;
-  color: white;
+  color: rgb(128, 255, 255);
 }
 .box {
   display: flex;
@@ -73,6 +73,23 @@ body,
   align-items: center;
   margin-top: 0.2rem;
 }
+.pop {
+  display: none;
+  height: 350px;
+  width: 350px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background-color: rgb(74, 194, 194);
+  border-radius: 2rem;
+  align-items: center;
+  transform: translate(-50%, -50%);
+}
+.pop h2 {
+  text-align: center;
+  color: rgb(0, 8, 8);
+}
+
 .card {
   display: flex;
   flex-direction: column;
@@ -89,19 +106,9 @@ body,
 }
 .card-btn {
   display: inline-block;
-  background-color: rgb(91, 255, 255);
+  color: rgb(91, 255, 255);
 }
 .card-img {
   width: 60%;
   align-items: center;
-}
-.pop {
-  display: none;
-  height: 500px;
-  width: 500px;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  background-color: aqua;
-  transform: treanslate (-50%, -50%);
 }

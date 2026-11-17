@@ -239,20 +239,25 @@ function inject(clothes) {
     `<div class="card" data-item="${clothes.name}">
      <h2 class="card-header">${clothes.name}</h2>
     <img class="card-img" src="${clothes.image}" alt="" />
-    <button id=".card-btn">Shop Here!</button>
+    <button id=".card-btn">Add to Cart</button>
     <p>${clothes.price}</p>
 </div>`,
   );
 }
 clothes.forEach((clothes) => inject(clothes));
+
+function showCart() {
+  document.querySelector(".pop").style.display = "flex";
+}
+showCart();
 //inject("Mason");
 //btn.addEventListener("click", function () {
 // x++;
 // header.textContent = `Clicked${x} rgb(${r}, ${g}, ${b})`;
 //});
-//const buttons = document.querySelectorAll("button");
-//buttons.forEach((button) =>
-//button.addEventListener("click", function (event) {
-//console.log(event.target.closest(".card").getAttribute("data-item"));
-//}),
-//);
+const buttons = document.querySelectorAll("button");
+buttons.forEach((button) =>
+  button.addEventListener("click", function (event) {
+    console.log(event.target.closest(".card").getAttribute("data-item"));
+  }),
+);
