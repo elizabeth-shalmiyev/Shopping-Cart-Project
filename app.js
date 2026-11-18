@@ -249,15 +249,27 @@ clothes.forEach((clothes) => inject(clothes));
 function showCart() {
   document.querySelector(".pop").style.display = "flex";
 }
-showCart();
+
+function hideCart() {
+  document.querySelector(".pop").style.display = "none";
+}
 //inject("Mason");
 //btn.addEventListener("click", function () {
 // x++;
 // header.textContent = `Clicked${x} rgb(${r}, ${g}, ${b})`;
 //});
 const buttons = document.querySelectorAll("button");
-buttons.forEach((button) =>
+buttons.forEach((button, index) =>
   button.addEventListener("click", function (event) {
-    console.log(event.target.closest(".card").getAttribute("data-item"));
+    const item = clothes[index];
+    document
+      .querySelector("#cart-items")
+      .insertAdjacentHTML("beforeend", `<p>${item.name}: ${item.price}.00</p>`);
+    showCart();
   }),
 );
+
+const closebutton = document.querySelector("#close-popup");
+closebutton.addEventListener("click", hideCart);
+
+//console.log(event.target.closest(".card").getAttribute("data-item"));
