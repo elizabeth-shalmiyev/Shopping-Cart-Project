@@ -273,3 +273,11 @@ const closebutton = document.querySelector("#close-popup");
 closebutton.addEventListener("click", hideCart);
 
 //console.log(event.target.closest(".card").getAttribute("data-item"));
+
+//functionTotal(){
+//console.log(sumValues(scores));
+//}
+//function addCart(clothes) {
+//const addCart = {};
+//console.log(sumValues(clothes.price));
+//}
