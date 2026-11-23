@@ -259,8 +259,8 @@ function hideCart() {
 // header.textContent = `Clicked${x} rgb(${r}, ${g}, ${b})`;
 //});
 const buttons = document.querySelectorAll(".card-btn");
-buttons.forEach((button, index) =>
-  button.addEventListener("click", () => {
+buttons.forEach((button) =>
+  button.addEventListener("click", function (event) {
     const item = clothes[index];
     document
       .querySelector("#cart-items")
