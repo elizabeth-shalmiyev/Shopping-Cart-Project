@@ -6,7 +6,6 @@ body,
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  background-color: rgb(255, 222, 230);
 }
 
 .hero {
@@ -133,12 +132,14 @@ body,
   width: 60%;
   align-items: center;
 }
+.card-btn {
+  display: inline-block;
+  background-color: rgb(152, 255, 255);
+  color: rgb(255, 130, 161)
+  border-radius: 5rem 5rem;
+  padding: 3;
+}
 .card-p {
   font-size: 1.5rem;
   color: rgb(255, 132, 163);
-}
-.card-btn {
-  background-color: rgb(152, 255, 255);
-  border-radius: 3rem;
-  padding: 3;
 }

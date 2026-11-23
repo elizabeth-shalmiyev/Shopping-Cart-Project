@@ -220,7 +220,7 @@ function RemovefromCart(clothes) {
 //AddTotal("Shorts");
 
 const box = document.querySelector(".box");
-box.style.backgroundColor = "teal";
+box.style.backgroundColor = "rgb(255, 222, 230)";
 const header = document.getElementById("color");
 const btn = document.querySelector("#btn");
 let x = 0;
@@ -240,7 +240,7 @@ function inject(clothes) {
      <h2 class="card-header">${clothes.name}</h2>
     <img class="card-img" src="${clothes.image}" alt="" />
     <button id=".card-btn">Add to Cart</button>
-    <p>${clothes.price}</p>
+    <p>$${clothes.price}.00</p>
 </div>`,
   );
 }
@@ -258,9 +258,9 @@ function hideCart() {
 // x++;
 // header.textContent = `Clicked${x} rgb(${r}, ${g}, ${b})`;
 //});
-const buttons = document.querySelectorAll("button");
+const buttons = document.querySelectorAll(".card-btn");
 buttons.forEach((button, index) =>
-  button.addEventListener("click", function (event) {
+  button.addEventListener("click", () => {
     const item = clothes[index];
     document
       .querySelector("#cart-items")
