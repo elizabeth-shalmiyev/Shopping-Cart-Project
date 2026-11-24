@@ -239,7 +239,7 @@ function inject(clothes) {
     `<div class="card" data-item="${clothes.name}">
      <h2 class="card-header">${clothes.name}</h2>
     <img class="card-img" src="${clothes.image}" alt="" />
-    <button id=".card-btn">Add to Cart</button>
+    <button class=".card-btn">Add to Cart</button>
     <p>$${clothes.price}.00</p>
 </div>`,
   );
@@ -258,17 +258,36 @@ function hideCart() {
 // x++;
 // header.textContent = `Clicked${x} rgb(${r}, ${g}, ${b})`;
 //});
+//const buttons = document.querySelectorAll("#btn");
+//buttons.forEach((button) =>
+//button.addEventListener("click", function (event) {
+// const item = clothes[index];
+// document.insertAdjacentHTML(
+// "beforeend",
+// `<p>${item.name}: ${item.price}.00</p>`,
+//);
+//showCart();
+//.insertAdjacentHTML("beforeend", `<p>${item.name}: ${item.price}.00</p>`);
+//}),
+//);
+//function showCart() {
+//document.querySelector(".pop").style.display = "flex";
+//}
+//showCart();
+
 const buttons = document.querySelectorAll(".card-btn");
 buttons.forEach((button) =>
   button.addEventListener("click", function (event) {
-    const item = clothes[index];
-    document
-      .querySelector("#cart-items")
-      .insertAdjacentHTML("beforeend", `<p>${item.name}: ${item.price}.00</p>`);
+    console.log(event.target.closest(".card").getAttribute("data-item"));
+    const item = clothes[index]; //create a term for item.
+    clothes.filter((clothes) => (clothes = "data-item"));
+    document.insertAdjacentHTML(
+      "beforeend",
+      `<p>${item.name}: ${item.price}.00</p>`,
+    );
     showCart();
   }),
 );
-
 const closebutton = document.querySelector("#close-popup");
 closebutton.addEventListener("click", hideCart);
 
