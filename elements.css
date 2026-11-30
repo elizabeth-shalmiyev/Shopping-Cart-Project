@@ -127,11 +127,6 @@ body,
   text-shadow: 0 3px 6px rgb(255, 130, 161);
   color: rgb(255, 132, 163);
 }
-
-.card-img {
-  width: 60%;
-  align-items: center;
-}
 .card-btn {
   display: inline-block;
   background-color: rgb(152, 255, 255);
@@ -139,6 +134,11 @@ body,
   border-radius: 5rem 5rem;
   padding: 3;
 }
+.card-img {
+  width: 60%;
+  align-items: center;
+}
+
 .card-p {
   font-size: 1.5rem;
   color: rgb(255, 132, 163);

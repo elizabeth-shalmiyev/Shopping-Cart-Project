@@ -236,10 +236,10 @@ function inject(clothes) {
   const container = document.querySelector(".container");
   container.insertAdjacentHTML(
     "beforeend",
-    `<div class="card" data-item="${clothes.name}">
+    `<div class="card" data-item="${clothes.name}" data-category="${clothes.category}">
      <h2 class="card-header">${clothes.name}</h2>
     <img class="card-img" src="${clothes.image}" alt="" />
-    <button class=".card-btn">Add to Cart</button>
+    <button class="card-btn">Add to Cart</button>
     <p>$${clothes.price}.00</p>
 </div>`,
   );
@@ -276,18 +276,29 @@ function hideCart() {
 //showCart();
 
 const buttons = document.querySelectorAll(".card-btn");
-buttons.forEach((button) =>
+buttons.forEach((button, index) =>
   button.addEventListener("click", function (event) {
     console.log(event.target.closest(".card").getAttribute("data-item"));
     const item = clothes[index]; //create a term for item.
-    clothes.filter((clothes) => (clothes = "data-item"));
-    document.insertAdjacentHTML(
-      "beforeend",
-      `<p>${item.name}: ${item.price}.00</p>`,
-    );
+    //clothes.filter((clothes) => (clothes = "data-item"));
+    document.querySelector("#cart-items");
+    document
+      .getElementById("cart-popup")
+      .insertAdjacentHTML("beforeend", `<p>${item.name}: ${item.price}.00</p>`);
     showCart();
+    console.log("Testing");
   }),
 );
+//function filterByCat(category) {
+//document.querySelectorAll(".cards").forEach((card) => {
+//let cardCat = card.getAttribute("data-category");
+// if(category===cardCat || category = all){
+//card.style.display="flex";
+//} else{
+// card.style.display="none";
+//}
+//});
+//}
 const closebutton = document.querySelector("#close-popup");
 closebutton.addEventListener("click", hideCart);
 
