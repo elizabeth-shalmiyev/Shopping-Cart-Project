@@ -193,6 +193,18 @@ const clothes = [
 
 //const ShownProducts = clothes.filter((clothes) => ButtonClick === true); //needs the button clicks to be added
 
+
+
+
+//AddtoCart("Shorts");
+//AddTotal("Shorts");
+
+const box = document.querySelector(".box");
+box.style.backgroundColor = "rgb(255, 222, 230)";
+const header = document.getElementById("color");
+const btn = document.querySelector("#btn");
+let x = 0;
+
 //add to cart
 const cart = [];
 function AddtoCart(clothes) {
@@ -206,24 +218,6 @@ function RemovefromCart(clothes) {
   clothes.pull;
   return cart.length; //return that
 }
-
-//add total
-//function AddTotal(clothes) {
-// let price = 0;
-// if (AddtoCart === true) {
-//   clothes.forEach((clothes) => console.log(Object.values(price)));
-// }
-// console.log(price);
-//}
-
-//AddtoCart("Shorts");
-//AddTotal("Shorts");
-
-const box = document.querySelector(".box");
-box.style.backgroundColor = "rgb(255, 222, 230)";
-const header = document.getElementById("color");
-const btn = document.querySelector("#btn");
-let x = 0;
 
 //function rgb() {
 //let r = Math.floor(Math.random() * 256);
@@ -285,7 +279,7 @@ buttons.forEach((button) =>
       "beforeend",
       `<p>${item.name}: ${item.price}.00</p>`,
     );
-    showCart();
+    showCart()
   }),
 );
 const closebutton = document.querySelector("#close-popup");
@@ -299,4 +293,12 @@ closebutton.addEventListener("click", hideCart);
 //function addCart(clothes) {
 //const addCart = {};
 //console.log(sumValues(clothes.price));
+//}
+//add total
+//function AddTotal(clothes) {
+// let price = 0;
+// if (AddtoCart === true) {
+//   clothes.forEach((clothes) => console.log(Object.values(price)));
+// }
+// console.log(price);
 //}
