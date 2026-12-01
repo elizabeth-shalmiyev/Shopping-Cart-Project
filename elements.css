@@ -70,7 +70,25 @@ body,
   align-items: center;
   margin-top: 0.2rem;
   background-color: rgb(255, 236, 240);
-  text-shadow: 0 8px 4px rgb(255, 132, 163);
+}
+.header {
+  display: flex;
+  background-color: rgb(255, 236, 240);
+  width: 100%;
+  padding: 2rem;
+}
+.header h2 {
+  font-size: 6rem;
+  color: rgb(255, 130, 161);
+  width: 100%;
+}
+.header-btn {
+  display: flex;
+  background-color: rgb(187, 255, 255);
+  color: rgb(74, 194, 194);
+  padding: 3;
+  font-size: 4rem;
+  justify-content: space-around;
 }
 .pop {
   display: flex;
