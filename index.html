@@ -7,9 +7,11 @@
 </head>
 <header class="header">
     <h2>Menu</h2>
-    <button class=".header-btn">Tops</button>
-    <button class=".header-btn">Pants</button>
-    <button class=".header-btn">Accessories</button>
+    <button class="header-btn" data-category="tops">Tops</button>
+    <button class="header-btn" data-category="pants">Pants</button>
+    <button class="header-btn" data-category="accessories">Accessories</button>
+    <button class="header-btn" data-category="all">All</button>
+    <button id="open-cart-btn" class="cart-btn">Cart</button> 
 </header>
 <section class="hero">
     <div class="hero-content">
@@ -28,7 +30,11 @@
 </div> -->
 <div id="cart-popup" class="pop">
     <h2>Cart</h2>
-    <div id="cart-items"></div>
+    <div id="cart-items">
+        <button id="remove-btn">
+    <h2>Remove from Cart</h2>
+        </button>
+    </div>
     <button id="close-popup">Close!</button>
 </div>
     </section>

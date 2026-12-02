@@ -266,6 +266,7 @@ function hideCart() {
 //}
 //showCart();
 
+//Add to Cart
 const buttons = document.querySelectorAll(".card-btn");
 buttons.forEach((button, index) =>
   button.addEventListener("click", function (event) {
@@ -277,21 +278,33 @@ buttons.forEach((button, index) =>
       .getElementById("cart-popup")
       .insertAdjacentHTML("beforeend", `<p>${item.name}: ${item.price}.00</p>`);
     showCart();
-    console.log("Testing");
+    //console.log("Testing");
   }),
 );
-//function filterByCat(category) {
-//document.querySelectorAll(".cards").forEach((card) => {
-//let cardCat = card.getAttribute("data-category");
-// if(category===cardCat || category = all){
-//card.style.display="flex";
-//} else{
-// card.style.display="none";
-//}
-//});
-//}
+function filterByCat(category) {
+  document.querySelectorAll(".cards").forEach((card) => {
+    let cardCat = card.getAttribute("data-category");
+    if (category === cardCat || category === all) {
+      card.style.display = "flex";
+    } else {
+      card.style.display = "none";
+    }
+  });
+}
 const closebutton = document.querySelector("#close-popup");
 closebutton.addEventListener("click", hideCart);
+
+//add to cart
+
+//remove from cart
+let fullcart = ["Plaid Button Top", "Summer Blouse", "Halter Top"];
+let removed = fullcart.splice(0, 1);
+console.log(removed);
+const removebutton = document.querySelector("#remove-btn");
+
+//add total together
+//let total=0;
+//function Total()
 
 //console.log(event.target.closest(".card").getAttribute("data-item"));
 
