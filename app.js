@@ -276,7 +276,10 @@ buttons.forEach((button, index) =>
     document.querySelector("#cart-items");
     document
       .getElementById("cart-popup")
-      .insertAdjacentHTML("beforeend", `<p>${item.name}: ${item.price}.00</p>`);
+      .insertAdjacentHTML(
+        "beforeend",
+        `<p>${item.name}: ${item.price}.00-.toFixed(2)</p>`,
+      );
     showCart();
     //console.log("Testing");
   }),
@@ -297,14 +300,27 @@ closebutton.addEventListener("click", hideCart);
 //add to cart
 
 //remove from cart
-let fullcart = ["Plaid Button Top", "Summer Blouse", "Halter Top"];
-let removed = fullcart.splice(0, 1);
-console.log(removed);
 const removebutton = document.querySelector("#remove-btn");
+removebutton.addEventListener("click", removeCart);
+function removeCart() {
+  document.querySelectorAll("#cart-items");
+  let fullcart = ["Plaid Button Top", "Summer Blouse", "Halter Top"]; //[${`cart.items[0]}]
+  let remove = fullcart.splice(0, 1);
+}
+
+//document.querySelectorAll("#cart-items");
+//let fullcart = ["Plaid Button Top", "Summer Blouse", "Halter Top"];
+//let removed = fullcart.splice(0, 1);
+//console.log(removed);
+//const removebutton = document.querySelector("#remove-btn");
 
 //add total together
 //let total=0;
-//function Total()
+//function Total(
+//document.querySelector("cart-total");
+//totalEl.insertTextContent='insert stuff'
+
+//)
 
 //console.log(event.target.closest(".card").getAttribute("data-item"));
 
