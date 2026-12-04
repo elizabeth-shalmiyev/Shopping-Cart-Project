@@ -237,7 +237,6 @@ function inject(clothes) {
 }
 clothes.forEach((clothes) => inject(clothes));
 
-
 //inject("Mason");
 //btn.addEventListener("click", function () {
 // x++;
@@ -255,10 +254,10 @@ clothes.forEach((clothes) => inject(clothes));
 //.insertAdjacentHTML("beforeend", `<p>${item.name}: ${item.price}.00</p>`);
 //}),
 //);
-//function showCart() {
-//document.querySelector(".pop").style.display = "flex";
-//}
-//showCart();
+function showCart() {
+  document.querySelector(".pop").style.display = "flex";
+}
+showCart();
 
 //Add to Cart
 const buttons = document.querySelectorAll(".card-btn");
@@ -267,6 +266,7 @@ buttons.forEach((button, index) =>
     console.log(event.target.closest(".card").getAttribute("data-item"));
     const item = clothes[index]; //create a term for item.
     //clothes.filter((clothes) => (clothes = "data-item"));
+    //totoal +=
     document.querySelector("#cart-items");
     document
       .getElementById("cart-popup")
@@ -274,6 +274,7 @@ buttons.forEach((button, index) =>
         "beforeend",
         `<p>${item.name}: ${item.price}.00-.toFixed(2)</p>`,
       );
+    Total();
     showCart();
     //console.log("Testing");
   }),
@@ -288,19 +289,21 @@ function filterByCat(category) {
     }
   });
 }
+function hideCart() {
+  document.querySelector(".pop").style.display = "none";
+}
 const closebutton = document.querySelector("#close-popup");
 closebutton.addEventListener("click", hideCart);
 
 //add to cart
 
 //remove from cart
-const removebutton = document.querySelector("#remove-btn");
-removebutton.addEventListener("click", removeCart);
-function removeCart() {
-  document.querySelectorAll("#cart-items");
-  let fullcart = ["Plaid Button Top", "Summer Blouse", "Halter Top"]; //[${`cart.items[0]}]
-  let remove = fullcart.splice(0, 1);
-}
+//const removebutton = document.querySelector("#remove-btn");
+//removebutton.addEventListener("click", removeCart);
+//function removeCart() {
+//document.querySelectorAll("#cart-items");
+// fullcart.splice(0, 1);
+//}
 //Testing to see if i can edit it at home. Testing. Testing.
 
 //document.querySelectorAll("#cart-items");
@@ -309,11 +312,11 @@ function removeCart() {
 //console.log(removed);
 //const removebutton = document.querySelector("#remove-btn");
 
-//add total together
 //let total=0;
-//function Total(
-//document.querySelector("cart-total");
-//totalEl.insertTextContent='insert stuff'
+//function createtotal(
+//const totalEl=document.querySelector("cart-total"),
+//totalEl,TextContent=`The total is ${.toFixed(2)}`,
+//)
 
 //)
 
