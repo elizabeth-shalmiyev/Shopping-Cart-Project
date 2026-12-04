@@ -237,13 +237,7 @@ function inject(clothes) {
 }
 clothes.forEach((clothes) => inject(clothes));
 
-function showCart() {
-  document.querySelector(".pop").style.display = "flex";
-}
 
-function hideCart() {
-  document.querySelector(".pop").style.display = "none";
-}
 //inject("Mason");
 //btn.addEventListener("click", function () {
 // x++;
@@ -307,6 +301,7 @@ function removeCart() {
   let fullcart = ["Plaid Button Top", "Summer Blouse", "Halter Top"]; //[${`cart.items[0]}]
   let remove = fullcart.splice(0, 1);
 }
+//testing to see if i can edit it at home.
 
 //document.querySelectorAll("#cart-items");
 //let fullcart = ["Plaid Button Top", "Summer Blouse", "Halter Top"];
