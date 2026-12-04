@@ -301,7 +301,7 @@ function removeCart() {
   let fullcart = ["Plaid Button Top", "Summer Blouse", "Halter Top"]; //[${`cart.items[0]}]
   let remove = fullcart.splice(0, 1);
 }
-//Testing to see if i can edit it at home. Testing.
+//Testing to see if i can edit it at home. Testing. Testing.
 
 //document.querySelectorAll("#cart-items");
 //let fullcart = ["Plaid Button Top", "Summer Blouse", "Halter Top"];
