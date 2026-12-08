@@ -196,25 +196,25 @@ const clothes = [
 //AddtoCart("Shorts");
 //AddTotal("Shorts");
 
-const box = document.querySelector(".box");
-box.style.backgroundColor = "rgb(255, 222, 230)";
-const header = document.getElementById("color");
-const btn = document.querySelector("#btn");
+const box = document.querySelector(".box"); //select box
+box.style.backgroundColor = "rgb(255, 222, 230)"; //background color
+const header = document.getElementById("color"); //select header and its color
+const btn = document.querySelector("#btn"); //select button
 let x = 0;
 
 //add to cart
-const cart = [];
-function AddtoCart(clothes) {
-  clothes.push; //add to the list
-  return cart.length; //return that
-}
+//const cart = [];
+//function AddtoCart(clothes) {
+  //clothes.push; //add to the list
+  //return cart.length; //return that
+//}
 
 //remove items from cart
 
-function RemovefromCart(clothes) {
-  clothes.pull;
-  return cart.length; //return that
-}
+//function RemovefromCart(clothes) {
+  //clothes.pull;
+  //return cart.length; //return that
+//}
 
 //function rgb() {
 //let r = Math.floor(Math.random() * 256);
@@ -223,8 +223,8 @@ function RemovefromCart(clothes) {
 // box.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
 //}
 
-function inject(clothes) {
-  const container = document.querySelector(".container");
+function inject(clothes) { //inject item
+  const container = document.querySelector(".container"); //select container
   container.insertAdjacentHTML(
     "beforeend",
     `<div class="card" data-item="${clothes.name}" data-category="${clothes.category}">
@@ -232,7 +232,7 @@ function inject(clothes) {
     <img class="card-img" src="${clothes.image}" alt="" />
     <button class="card-btn">Add to Cart</button>
     <p>$${clothes.price}.00</p>
-</div>`,
+</div>`, //there, insert this commented out html
   );
 }
 clothes.forEach((clothes) => inject(clothes));
@@ -242,18 +242,6 @@ clothes.forEach((clothes) => inject(clothes));
 // x++;
 // header.textContent = `Clicked${x} rgb(${r}, ${g}, ${b})`;
 //});
-//const buttons = document.querySelectorAll("#btn");
-//buttons.forEach((button) =>
-//button.addEventListener("click", function (event) {
-// const item = clothes[index];
-// document.insertAdjacentHTML(
-// "beforeend",
-// `<p>${item.name}: ${item.price}.00</p>`,
-//);
-//showCart();
-//.insertAdjacentHTML("beforeend", `<p>${item.name}: ${item.price}.00</p>`);
-//}),
-//);
 function showCart() {
   document.querySelector(".pop").style.display = "flex";
 }
@@ -264,9 +252,7 @@ const buttons = document.querySelectorAll(".card-btn");
 buttons.forEach((button, index) =>
   button.addEventListener("click", function (event) {
     console.log(event.target.closest(".card").getAttribute("data-item"));
-    const item = clothes[index]; //create a term for item.
-    //clothes.filter((clothes) => (clothes = "data-item"));
-    //totoal +=
+    const item = clothes[index]; 
     document.querySelector("#cart-items");
     document
       .getElementById("cart-popup")
@@ -279,10 +265,19 @@ buttons.forEach((button, index) =>
     //console.log("Testing");
   }),
 );
+//remove from cart
+const removebutton = document.querySelector(".remove-btn");
+removebutton.addEventListener("click", removeCart);
+function removeCart() {
+document.querySelector(".cart-item");
+let fullcart=[document.querySelector("#cart-items")];
+fullcart.splice(0, 1);
+
+}
 function filterByCat(category) {
   document.querySelectorAll(".cards").forEach((card) => {
     let cardCat = card.getAttribute("data-category");
-    if (category === cardCat || category === all) {
+    if (category === cardCat || category === "all") {
       card.style.display = "flex";
     } else {
       card.style.display = "none";
@@ -297,13 +292,7 @@ closebutton.addEventListener("click", hideCart);
 
 //add to cart
 
-//remove from cart
-//const removebutton = document.querySelector("#remove-btn");
-//removebutton.addEventListener("click", removeCart);
-//function removeCart() {
-//document.querySelectorAll("#cart-items");
-// fullcart.splice(0, 1);
-//}
+
 //Testing to see if i can edit it at home. Testing. Testing.
 
 //document.querySelectorAll("#cart-items");
@@ -312,11 +301,12 @@ closebutton.addEventListener("click", hideCart);
 //console.log(removed);
 //const removebutton = document.querySelector("#remove-btn");
 
-//let total=0;
-//function createtotal(
-//const totalEl=document.querySelector("cart-total"),
-//totalEl,TextContent=`The total is ${.toFixed(2)}`,
-//)
+let total=0;
+function createtotal() {
+  const totalEl=document.querySelector("cart-total");
+  totalEl.textContent=`The total is ${toFixed()}`;
+}
+
 
 //)
 
