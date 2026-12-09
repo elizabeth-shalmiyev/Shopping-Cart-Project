@@ -11,7 +11,7 @@
     <button class="header-btn" data-category="pants">Pants</button>
     <button class="header-btn" data-category="accessories">Accessories</button>
     <button class="header-btn" data-category="all">All</button>
-    <button id="open-cart-btn" class="cart-btn">Cart</button> 
+    <button class="open-cart-btn">Cart</button> 
 </header>
 <section class="hero">
     <div class="hero-content">
@@ -22,7 +22,7 @@
 <body>
 <div class="box">
 <section class="container">
-<!-- <div class="card" data-item="${clothes.name}">
+<!-- <div class="card" data-item="${clothes.name}" data-category="${clothes.category"}">
  <h2 class="card-header">${clothes.name}</h2>
     <img class="card-img" src="${clothes.image}" alt="" />
     <button class=".card-btn">Add to Cart</button>
@@ -30,10 +30,7 @@
 </div> -->
 <div id="cart-popup" class="pop">
     <h2>Cart</h2>
-    <div id="cart-items">
-        <button id="remove-btn">
-    <h2>Remove from Cart</h2>
-        </button>
+    <div class="cart-items">
     <p class="cart-total">Your total is 0.00</p>
     </div>
     <button id="close-popup">Close!</button>

@@ -220,7 +220,6 @@ clothes.forEach((clothes) => inject(clothes));
 function showCart() {
   document.querySelector(".pop").style.display = "flex";
 }
-showCart();
 
 //Add to Cart
 let fullcart=[];
@@ -235,61 +234,84 @@ buttons.forEach((button, index) =>
       .getElementById("cart-popup")
       .insertAdjacentHTML(
         "beforeend",
-        `<p>${item.name}: $${item.price}.00</p>`,
+        `<div class="cart-item" data-item="${item.name}">
+        <p>${item.name}: $${item.price}.00</p> 
+        <button class="remove-btn">Remove from Cart</button>`,
       );
-   // createtotal();
+   //createtotal();
     showCart();
     //console.log("Testing");
   }),
 );
-//remove from cart
-const removebuttons = document.querySelectorAll(".remove-btn");
-removebuttons.forEach((removebutton, index)=>
-removebutton.addEventListener("click", function(event) {
-console.log(event.target.closest(".card-item")).remove();
-fullcart.splice(index, 1);
-showCart();
-document.querySelector(".cart-item");
-})
-)
+//Remove From Cart
+//const removebuttons = document.querySelectorAll(".remove-btn");
+//removebuttons.forEach((removebutton, index)=>
 
-//function filterByCat(category) {
-  //document.querySelectorAll(".cards").forEach(card) => {
-  //  let cardCat = card.getAttribute("data-category");
-   // if (category === cardCat || category === "all") {
-   //   card.style.display = "flex";
-   // } else {
-   //   card.style.display = "none";
-   // };
-   // }
- // }
+  document.addEventListener("click", (event) =>{
+//event.target.closest(".card").getAttribute("data-item"); 
+
+//const removed=event.target.closest(".remove-btn");
+//if (!removed) return;
+//const card= removed.closest(".cart-items");
+//if (!card) return;
+//const clothName=card.dataset.name;
+//const clothName=card.getAttribute("data-item");
+//console.log("Testing");
+//const clothIndex=fullcart.findIndex((item)=>item.name===clothName);
+//if(clothIndex !== -1) {
+ // fullcart.splice(clothIndex, 1);
+//} //possibly here
+//card.remove();
+//showCart(); //possibly here
+//  })
+
+
+function filterByCat(category) { //shouldnt be any issue?
+const cards = document.querySelectorAll(".card");
+cards.forEach((card) => {
+let cardCat = card.getAttribute("data-category");
+if (category === cardCat || category === "all") {
+card.style.display = "flex";
+} else {
+card.style.display = "none";
+};
+});
+}
+const categorybuttons = document.querySelectorAll(".header-btn");
+categorybuttons.forEach((categorybutton, index) => {
+  categorybutton.addEventListener("click", function(event) {
+    const category = event.target.getAttribute("data-category");
+    filterByCat(category);
+  })
+})
 function hideCart() {
   document.querySelector(".pop").style.display = "none";
 }
 const closebutton = document.querySelector("#close-popup");
 closebutton.addEventListener("click", hideCart);
 
-//add to cart
+//const cartbuttons = document.querySelectorAll(".open-cart-btn");
+//cartbuttons.forEach((cartbutton, index) => {
+ // cartbutton.addEventListener("click", function(event) {
+  //  showCart();
+ // }
+//}
 
-
-//Testing to see if i can edit it at home. Testing. Testing.
-
-//document.querySelectorAll("#cart-items");
-//let fullcart = ["Plaid Button Top", "Summer Blouse", "Halter Top"];
-//let removed = fullcart.splice(0, 1);
-//console.log(removed);
-//const removebutton = document.querySelector("#remove-btn");
-
-//let total=0;
-//function createtotal() {
+//function createtotal(CartItems=[]) {
+ // let total=0;
+  //const price = Number(x.getAttribute("data-price"));
+ // total += price;
+//}
+//document.querySelector(".cart-total").textContent=`The total is $${total.toFixed(2)}`;
 //const totalEl=document.querySelector(".cart-total");
-//totalEl.textContent=`The total is ${total.toFixed(2)}`;
+//const total=CartItems.reduce((sum, item)=> sum + (Number(item.price) || 0), 0);
+//totalEl.textContent=`The total is $${total.toFixed(2)}`;
+//return total;
 //}
 
 
-//)
-
-//console.log(event.target.closest(".card").getAttribute("data-item"));
+//Testing to see if i can edit it at home. Testing. Testing.
+//);
 
 //functionTotal(){
 //console.log(sumValues(scores));
@@ -305,4 +327,3 @@ closebutton.addEventListener("click", hideCart);
 //   clothes.forEach((clothes) => console.log(Object.values(price)));
 // }
 // console.log(price);
-//}
