@@ -238,7 +238,7 @@ buttons.forEach((button, index) =>
         <p>${item.name}: $${item.price}.00</p> 
         <button class="remove-btn">Remove from Cart</button>`,
       );
-   //createtotal();
+   createtotal();
     showCart();
     //console.log("Testing");
   }),
@@ -247,7 +247,7 @@ buttons.forEach((button, index) =>
 //const removebuttons = document.querySelectorAll(".remove-btn");
 //removebuttons.forEach((removebutton, index)=>
 
-  document.addEventListener("click", (event) =>{
+  //document.addEventListener("click", (event) =>{
 //event.target.closest(".card").getAttribute("data-item"); 
 
 //const removed=event.target.closest(".remove-btn");
@@ -297,10 +297,26 @@ closebutton.addEventListener("click", hideCart);
  // }
 //}
 
+function createtotal(cart=[]){
+  let total=0;
+  for(const item of cart){
+    total+= Number(item.getAttribute("price")) || 0;
+  }
+  const totalEl=document.querySelector(".cart-total");
+  if(totalEl){
+    totalEl.textContent=`The total is $${total.toFixed(2)}`;
+  }
+  return total;
+}
+createtotal(document.querySelectorAll(".cart-item"));
+
 //function createtotal(CartItems=[]) {
- // let total=0;
-  //const price = Number(x.getAttribute("data-price"));
- // total += price;
+ //let total=0;
+ //for (const item of cartItems) {
+ // total +
+// }
+//const price = Number(x.getAttribute("data-price"));
+ //total += price;
 //}
 //document.querySelector(".cart-total").textContent=`The total is $${total.toFixed(2)}`;
 //const totalEl=document.querySelector(".cart-total");
