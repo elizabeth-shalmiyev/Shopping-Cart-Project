@@ -202,27 +202,7 @@ const header = document.getElementById("color"); //select header and its color
 const btn = document.querySelector("#btn"); //select button
 let x = 0;
 
-//add to cart
-//const cart = [];
-//function AddtoCart(clothes) {
-  //clothes.push; //add to the list
-  //return cart.length; //return that
-//}
-
-//remove items from cart
-
-//function RemovefromCart(clothes) {
-  //clothes.pull;
-  //return cart.length; //return that
-//}
-
-//function rgb() {
-//let r = Math.floor(Math.random() * 256);
-//let g = Math.floor(Math.random() * 256);
-// let b = Math.floor(Math.random() * 256);
-// box.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
-//}
-
+//inject
 function inject(clothes) { //inject item
   const container = document.querySelector(".container"); //select container
   container.insertAdjacentHTML(
@@ -236,54 +216,53 @@ function inject(clothes) { //inject item
   );
 }
 clothes.forEach((clothes) => inject(clothes));
-
-//inject("Mason");
-//btn.addEventListener("click", function () {
-// x++;
-// header.textContent = `Clicked${x} rgb(${r}, ${g}, ${b})`;
-//});
+//show cart
 function showCart() {
   document.querySelector(".pop").style.display = "flex";
 }
 showCart();
 
 //Add to Cart
+let fullcart=[];
 const buttons = document.querySelectorAll(".card-btn");
 buttons.forEach((button, index) =>
   button.addEventListener("click", function (event) {
     console.log(event.target.closest(".card").getAttribute("data-item"));
     const item = clothes[index]; 
+    fullcart.push(item);
     document.querySelector("#cart-items");
     document
       .getElementById("cart-popup")
       .insertAdjacentHTML(
         "beforeend",
-        `<p>${item.name}: ${item.price}.00-.toFixed(2)</p>`,
+        `<p>${item.name}: $${item.price}.00</p>`,
       );
-    Total();
+   // createtotal();
     showCart();
     //console.log("Testing");
   }),
 );
 //remove from cart
-const removebutton = document.querySelector(".remove-btn");
-removebutton.addEventListener("click", removeCart);
-function removeCart() {
+const removebuttons = document.querySelectorAll(".remove-btn");
+removebuttons.forEach((removebutton, index)=>
+removebutton.addEventListener("click", function(event) {
+console.log(event.target.closest(".card-item")).remove();
+fullcart.splice(index, 1);
+showCart();
 document.querySelector(".cart-item");
-let fullcart=[document.querySelector("#cart-items")];
-fullcart.splice(0, 1);
+})
+)
 
-}
-function filterByCat(category) {
-  document.querySelectorAll(".cards").forEach((card) => {
-    let cardCat = card.getAttribute("data-category");
-    if (category === cardCat || category === "all") {
-      card.style.display = "flex";
-    } else {
-      card.style.display = "none";
-    }
-  });
-}
+//function filterByCat(category) {
+  //document.querySelectorAll(".cards").forEach(card) => {
+  //  let cardCat = card.getAttribute("data-category");
+   // if (category === cardCat || category === "all") {
+   //   card.style.display = "flex";
+   // } else {
+   //   card.style.display = "none";
+   // };
+   // }
+ // }
 function hideCart() {
   document.querySelector(".pop").style.display = "none";
 }
@@ -301,11 +280,11 @@ closebutton.addEventListener("click", hideCart);
 //console.log(removed);
 //const removebutton = document.querySelector("#remove-btn");
 
-let total=0;
-function createtotal() {
-  const totalEl=document.querySelector("cart-total");
-  totalEl.textContent=`The total is ${toFixed()}`;
-}
+//let total=0;
+//function createtotal() {
+//const totalEl=document.querySelector(".cart-total");
+//totalEl.textContent=`The total is ${total.toFixed(2)}`;
+//}
 
 
 //)
