@@ -93,7 +93,7 @@ body,
   height: 100%;
   width: 100%;
 }
-.open-btn {
+.open-cart-btn {
   display: flex;
   background-color: rgb(187, 255, 255);
   color: rgb(0, 133, 133);
@@ -106,7 +106,7 @@ body,
 }
 
 .pop {
-  display: flex;
+  display: none;
   height: 350px;
   width: 350px;
   position: fixed;
@@ -154,7 +154,7 @@ body,
 }
 
 #close-popup {
-  color: rgb(74, 194, 194);
+  background-color: rgb(74, 194, 194);
 }
 #close-popup:hover {
   background-color: rgb(74, 194, 194);
@@ -192,6 +192,6 @@ body,
 }
 
 .card-p {
-  font-size: 1.5rem;
+  font-size: 1.0rem;
   color: rgb(255, 132, 163);
 }

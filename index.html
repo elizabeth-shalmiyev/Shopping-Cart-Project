@@ -16,7 +16,7 @@
 <section class="hero">
     <div class="hero-content">
         <h1>Malibu Fashion</h1>
-        <p>Learn more</p>
+        <p>For Your Favorite Fashion Needs</p>
     </div>
 </section>
 <body>
@@ -27,11 +27,12 @@
     <img class="card-img" src="${clothes.image}" alt="" />
     <button class="card-btn">Add to Cart</button>
     <p class="card-p">${clothes.price}</p>
+    <p class="card-p">${clothes.color}</p>
 </div> -->
 <div id="cart-popup" class="pop">
     <h2>Cart</h2>
     <div class="cart-items">
- <p class="cart=total">${totalEl.textContent}></p>
+ <p class="cart-total">${totalEl.textContent}</p>
     </div>
     <button id="close-popup">Close!</button>  
 </div>
