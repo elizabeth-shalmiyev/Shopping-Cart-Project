@@ -222,25 +222,31 @@ function showCart() {
 }
 
 //Add to Cart
+
+///function createtotal(){
+ // let total=0;
+  //for(const x of fullcart){
+  //  price = document.querySelector(".card-p");
+  //  total+= Number(price) || 0;
+  //}
+  //const totalEl=document.querySelector(".cart-total");
+ // totalEl.textContent=`The total is $${total.toFixed(2)}`;
+  //document
+  //.querySelector(".cart-total")
+  //.insertAdjacentHTML(
+   // "beforeend",
+ //   `<p class="cart=total">${totalEl.textContent}></p>`
+ // );
+
+//}
+//createtotal(document.querySelector(".cart-item"));
 let fullcart=[];
-function createtotal(cart=[]){
-  let total=0;
-  for(const item of cart){
-    total+= Number(item.getAttribute("price")) || 0;
-  }
-  const totalEl=document.querySelector(".cart-total");
-  if(totalEl){
-    totalEl.textContent=`The total is $${total.toFixed(2)}`;
-  }
-  return total;
-}
-createtotal(document.querySelectorAll(".cart-item"));
 const buttons = document.querySelectorAll(".card-btn");
 buttons.forEach((button, index) =>
   button.addEventListener("click", function (event) {
     console.log(event.target.closest(".card").getAttribute("data-item"));
     const item = clothes[index]; 
-    fullcart.push(item);
+   fullcart.push(item);
     document.querySelector("#cart-items");
     document
       .getElementById("cart-popup")
@@ -250,32 +256,39 @@ buttons.forEach((button, index) =>
         <p>${item.name}: $${item.price}.00</p> 
         <button class="remove-btn">Remove from Cart</button>`,
       );
-   createtotal();
-    showCart();
+      //return total;
+       showCart();
     //console.log("Testing");
   }),
 );
+//open cart
+const opencartbutton = document.querySelectorAll(".open-cart-btn");
+opencartbutton.forEach((button)=>
+  button.addEventListener("click", function (event) {
+    showCart(); 
+  }),
+);
+
 //Remove From Cart
-//const removebuttons = document.querySelectorAll(".remove-btn");
-//removebuttons.forEach((removebutton, index)=>
-
-  //document.addEventListener("click", (event) =>{
-//event.target.closest(".card").getAttribute("data-item"); 
-
-//const removed=event.target.closest(".remove-btn");
-//if (!removed) return;
-//const card= removed.closest(".cart-items");
-//if (!card) return;
-//const clothName=card.dataset.name;
-//const clothName=card.getAttribute("data-item");
-//console.log("Testing");
-//const clothIndex=fullcart.findIndex((item)=>item.name===clothName);
-//if(clothIndex !== -1) {
- // fullcart.splice(clothIndex, 1);
-//} //possibly here
-//card.remove();
-//showCart(); //possibly here
-//  })
+//let fullcart=[];
+const removebuttons = document.querySelectorAll(".remove-btn");
+removebuttons.forEach((button, index)=>
+button.addEventListener("click", (event) =>{
+event.target.closest(".card").getAttribute("data-item"); 
+const removed=event.target.closest(".remove-btn");
+if (!removed) return;
+const card= removed.closest(".cart-item");
+if (!card) return;
+const clothName=card.getAttribute("data-item");
+console.log("Testing");
+const clothIndex=fullcart.findIndex((item)=>item.name===clothName);
+if(clothIndex !== -1) {
+fullcart.splice(clothIndex, 1);
+} //possibly here
+card.remove();
+showCart(); //possibly here
+ }),
+);
 
 
 function filterByCat(category) { //shouldnt be any issue?
