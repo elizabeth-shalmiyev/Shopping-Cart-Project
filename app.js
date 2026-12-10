@@ -223,6 +223,18 @@ function showCart() {
 
 //Add to Cart
 let fullcart=[];
+function createtotal(cart=[]){
+  let total=0;
+  for(const item of cart){
+    total+= Number(item.getAttribute("price")) || 0;
+  }
+  const totalEl=document.querySelector(".cart-total");
+  if(totalEl){
+    totalEl.textContent=`The total is $${total.toFixed(2)}`;
+  }
+  return total;
+}
+createtotal(document.querySelectorAll(".cart-item"));
 const buttons = document.querySelectorAll(".card-btn");
 buttons.forEach((button, index) =>
   button.addEventListener("click", function (event) {
@@ -297,18 +309,7 @@ closebutton.addEventListener("click", hideCart);
  // }
 //}
 
-function createtotal(cart=[]){
-  let total=0;
-  for(const item of cart){
-    total+= Number(item.getAttribute("price")) || 0;
-  }
-  const totalEl=document.querySelector(".cart-total");
-  if(totalEl){
-    totalEl.textContent=`The total is $${total.toFixed(2)}`;
-  }
-  return total;
-}
-createtotal(document.querySelectorAll(".cart-item"));
+
 
 //function createtotal(CartItems=[]) {
  //let total=0;
