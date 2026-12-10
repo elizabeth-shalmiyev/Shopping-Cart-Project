@@ -104,6 +104,7 @@ body,
   height: 100%;
   width: 100%;
 }
+
 .pop {
   display: flex;
   height: 350px;
@@ -125,12 +126,14 @@ body,
   color: rgb(255, 130, 161);
   padding: 2rem;
 }
-.cart-popup p{
+
+.cart-popup {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 10px 8px;
 }
+
 .remove-btn {
   display: flex;
   margin-left: auto;

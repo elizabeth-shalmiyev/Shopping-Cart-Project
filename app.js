@@ -223,23 +223,22 @@ function showCart() {
 
 //Add to Cart
 
-///function createtotal(){
- // let total=0;
-  //for(const x of fullcart){
-  //  price = document.querySelector(".card-p");
-  //  total+= Number(price) || 0;
-  //}
-  //const totalEl=document.querySelector(".cart-total");
- // totalEl.textContent=`The total is $${total.toFixed(2)}`;
-  //document
-  //.querySelector(".cart-total")
-  //.insertAdjacentHTML(
-   // "beforeend",
- //   `<p class="cart=total">${totalEl.textContent}></p>`
- // );
-
-//}
-//createtotal(document.querySelector(".cart-item"));
+function createtotal(){
+let total=0;
+for(const x of fullcart){
+ price = document.querySelector(".card-p");
+ total+= Number(price) || 0;
+}
+const totalEl=document.querySelector(".cart-total");
+ totalEl.textContent=`The total is $${total.toFixed(2)}`;
+document
+  .querySelector(".cart-total")
+  .insertAdjacentHTML(
+   "beforeend",
+ `<p class=".cart-total">${totalEl.textContent}></p>`
+ );
+}
+createtotal(document.querySelector(".cart-item"));
 let fullcart=[];
 const buttons = document.querySelectorAll(".card-btn");
 buttons.forEach((button, index) =>
@@ -271,24 +270,27 @@ opencartbutton.forEach((button)=>
 
 //Remove From Cart
 //let fullcart=[];
-const removebuttons = document.querySelectorAll(".remove-btn");
-removebuttons.forEach((button, index)=>
-button.addEventListener("click", (event) =>{
-event.target.closest(".card").getAttribute("data-item"); 
+//const removebuttons = document.querySelectorAll(".remove-btn");
+//console.log("this works 1", removebuttons.length); //works
+//removebuttons.forEach((button)=>
+document.addEventListener("click", function (event) {
+  //console.log("this works 2");
+//event.target.closest(".card").getAttribute("data-item"); 
+//const item =clothes[index];
+//fullcart.pull(item);
 const removed=event.target.closest(".remove-btn");
 if (!removed) return;
 const card= removed.closest(".cart-item");
 if (!card) return;
 const clothName=card.getAttribute("data-item");
-console.log("Testing");
+//console.log("Testing");
 const clothIndex=fullcart.findIndex((item)=>item.name===clothName);
 if(clothIndex !== -1) {
 fullcart.splice(clothIndex, 1);
 } //possibly here
 card.remove();
 showCart(); //possibly here
- }),
-);
+ });
 
 
 function filterByCat(category) { //shouldnt be any issue?
